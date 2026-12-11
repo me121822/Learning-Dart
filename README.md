@@ -19,7 +19,7 @@
 ```bash
 dart run nombre_del_archivo.dart
 ```
-##### En la carpeta "data" encontraras una guia para aprenderlo progresivamente 
+##### En la carpeta "data" encontraras informacion, guias, enlaces y contenido para aprender dart progresivamente
 
 ## 🗺️ Siguiente parada
 
