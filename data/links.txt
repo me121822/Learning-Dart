@@ -1,0 +1,8 @@
+1- Videos 
+# Curso de dart-flutter
+https://www.youtube.com/playlist?list=PL2Z95CSZ1N4G9RxzDNWai6krN1dmJqiNS
+# Curso dart
+https://www.youtube.com/playlist?list=PLl_hIu4u7P65OQk_zAxogUjP4YJLQQT1W
+
+2- Links web
+https://exercism.org/es-419/tracks/dart
